@@ -1,0 +1,12 @@
+HTTrack3.52-0 launched on Thu, 31 Dec 2026 03:01:56 at https://baio.se/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://baio.se/#httrack-bundle=baio.se -O1 "C:\My Web Sites\baio.se" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+03:07:10	Error: 	"Not Found" (404) at link https://baio.se/js/ (from https://baio.se/dist/js/main.js?cb=d15e46a5853c5558d03ea96ebfe5de1abe580719)
+
+HTTrack Website Copier/3.52-0 mirror complete in 5 minutes 14 seconds : 371 links scanned, 369 files written (769724595 bytes overall) [769363432 bytes received at 2450202 bytes/sec], 889902 bytes transferred using HTTP compression in 24 files, ratio 22%, 11.2 requests per connection
+(1 errors, 0 warnings, 0 messages)
